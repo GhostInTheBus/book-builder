@@ -118,3 +118,7 @@ location /book-builder/ {
 ## Browser support
 
 Works in **Chrome** and **Edge**. The folder picker uses the File System Access API which Safari and Firefox do not fully support yet.
+
+## Support
+
+If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
